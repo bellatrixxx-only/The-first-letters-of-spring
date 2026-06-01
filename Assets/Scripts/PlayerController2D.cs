@@ -26,6 +26,13 @@ public class PlayerController2D : MonoBehaviour
 
     private void Update()
     {
+        
+        if (currentInteractable != null && Input.GetKeyDown(KeyCode.E))
+        {
+            Debug.Log($"[Player] Нажата E! Текущий объект: {currentInteractable.name}");
+            currentInteractable.onInteract?.Invoke();
+        }
+
         if (!canMove)
         {
             movement = Vector2.zero;
@@ -40,12 +47,6 @@ public class PlayerController2D : MonoBehaviour
         {
             float angle = Mathf.Atan2(movement.y, movement.x) * Mathf.Rad2Deg;
             rb.MoveRotation(angle + rotationOffset);
-        }
-
-       
-        if (currentInteractable != null && Input.GetKeyDown(KeyCode.E))
-        {
-            currentInteractable.onInteract?.Invoke();
         }
     }
 

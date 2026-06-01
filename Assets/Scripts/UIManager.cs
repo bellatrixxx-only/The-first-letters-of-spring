@@ -116,4 +116,36 @@ public class UIManager : MonoBehaviour
         HideAllPanels();
         if (mainMenuPanel != null) mainMenuPanel.SetActive(true);
     }
+
+    [Header("Overlays")]
+    [SerializeField] private Image whiteOverlay;
+
+    public void FadeToWhite()
+    {
+        Debug.Log("[UIManager] FadeToWhite вызван");
+        if (whiteOverlay == null)
+        {
+            Debug.LogError("❌ whiteOverlay не назначен в UIManager!");
+            return;
+        }
+
+        whiteOverlay.gameObject.SetActive(true);
+        whiteOverlay.color = Color.clear;
+        StartCoroutine(FadeWhiteCoroutine());
+    }
+
+    private System.Collections.IEnumerator FadeWhiteCoroutine()
+    {
+        float duration = 2f;
+        for (float t = 0; t < duration; t += Time.deltaTime)
+        {
+            whiteOverlay.color = new Color(1, 1, 1, t / duration);
+            yield return null;
+        }
+        whiteOverlay.color = Color.white;
+        Debug.Log("[UIManager] Экран полностью белый. История завершена.");
+        Time.timeScale = 0;
+    }
+
+
 }

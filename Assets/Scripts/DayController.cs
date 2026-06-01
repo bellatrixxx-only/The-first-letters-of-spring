@@ -1,100 +1,138 @@
 ﻿using UnityEngine;
-using UnityEngine.Events;
 
 public class DayController : MonoBehaviour
 {
-  
-    public enum Phase { Translation, FindItem, SleepReady, Sleep, Done }
-    public Phase CurrentPhase { get; private set; }
+    [System.Serializable]
+    public class DayStep
+    {
+        public string itemName;
+        [TextArea] public string translationOriginal;
+        [TextArea] public string translationCorrect;
+        [TextArea] public string wrongOption1;
+        [TextArea] public string wrongOption2;
+        [TextArea] public string hintThought;
+        [TextArea] public string thoughtAfterFind;
+        public Interactable itemInteractable;
+    }
 
-    [Header("Day Settings")]
-    [SerializeField] private int dayNumber = 1;
+    [Header("Configuration")]
+    public DayStep[] steps;
+    public Interactable deskInteractable;
+    public Interactable doorInteractable;
 
-    [Header("Interactables")]
-    [SerializeField] private Interactable tableInteractable;
-    [SerializeField] private Interactable itemInteractable;
-    [SerializeField] private Interactable bedInteractable;
+    [Header("References")] 
+    [SerializeField] private TranslationScreenUI translationPanelRef;
 
-    [Header("Thoughts Texts")]
-    [TextArea][SerializeField] private string thoughtAfterTranslation = "Нужно найти фото...";
-    [TextArea][SerializeField] private string thoughtAfterItem = "Пора ложиться спать...";
-    [TextArea][SerializeField] private string thoughtAtBed = "Спокойной ночи...";
+    [Header("Texts")]
+    [TextArea] public string startThought = "Опять мне снилась жена... Пора просыпаться.";
+    [TextArea] public string finalThought = "Я открываю дверь... и вижу свет.";
 
-    public UnityEvent onDayComplete;
-
- 
-    private bool thoughtFromItem = false;
+    private int currentStepIndex = -1;
 
     private void Start()
     {
-        CurrentPhase = Phase.Translation;
         UpdateInteractables();
-        Debug.Log($"[Day{dayNumber}] Started. Phase: {CurrentPhase}");
+        UIManager.Instance.ShowThought(startThought);
+    }
+
+    public void OnDeskInteract()
+    {
+        Debug.Log($"[DayController] OnDeskInteract вызван для шага {currentStepIndex}");
+
+        if (currentStepIndex >= 0 && currentStepIndex < steps.Length)
+        {
+            if (translationPanelRef == null)
+            {
+                Debug.LogError("❌ translationPanelRef не назначен в Инспекторе DayController!");
+                return;
+            }
+
+            translationPanelRef.SetupStep(steps[currentStepIndex]);
+            UIManager.Instance.ShowTranslation();
+        }
+        else
+        {
+            Debug.LogWarning($" [DayController] Индекс вне диапазона: {currentStepIndex}");
+        }
     }
 
     public void OnTranslationComplete()
     {
-        if (CurrentPhase != Phase.Translation) return;
+        if (currentStepIndex >= 0 && currentStepIndex < steps.Length)
+        {
+            
+            SetInteractableState(deskInteractable, false);
+            SetInteractableState(steps[currentStepIndex].itemInteractable, true);
 
-        CurrentPhase = Phase.FindItem;
-        UpdateInteractables();
-        Debug.Log($"[Day{dayNumber}] Translation done. Showing thought.");
+            if (!string.IsNullOrEmpty(steps[currentStepIndex].hintThought))
+            {
+                UIManager.Instance.ShowThought(steps[currentStepIndex].hintThought);
+            }
+            else
+            {
 
-        UIManager.Instance.ShowThought(thoughtAfterTranslation);
+                UIManager.Instance.HideAllPanels();
+            }
+        }
     }
 
     public void OnItemFound()
     {
-        if (CurrentPhase != Phase.FindItem) return;
-
-        thoughtFromItem = true;
-        CurrentPhase = Phase.SleepReady; 
-        UpdateInteractables();
-        Debug.Log($"[Day{dayNumber}] Item found. Showing thought.");
-
-        UIManager.Instance.ShowThought(thoughtAfterItem);
-    }
-
-    public void OnBedInteract()
-    {
-        if (CurrentPhase != Phase.SleepReady) return;
-
-        CurrentPhase = Phase.Sleep;
-        UpdateInteractables();
-        Debug.Log($"[Day{dayNumber}] Bed interacted. Showing final thought.");
-
-        UIManager.Instance.ShowThought(thoughtAtBed);
+        if (currentStepIndex >= 0 && currentStepIndex < steps.Length)
+        {
+            UIManager.Instance.ShowThought(steps[currentStepIndex].thoughtAfterFind);
+        }
     }
 
     public void OnThoughtClosed()
     {
-        Debug.Log($"[DayController] OnThoughtClosed. Фаза: {CurrentPhase}, thoughtFromItem: {thoughtFromItem}");
+        Debug.Log($"[DayController] OnThoughtClosed вызван. Текущий индекс: {currentStepIndex}");
 
-        if (CurrentPhase == Phase.Sleep)
+        var player = FindObjectOfType<PlayerController2D>();
+        if (player != null)
         {
-            CurrentPhase = Phase.Done;
-            UpdateInteractables();
-            Debug.Log("День завершён. Запуск затемнения...");
-            UIManager.Instance?.FadeToBlack();
+            player.SetCanMove(true);
         }
-        else if (CurrentPhase == Phase.SleepReady)
+
+        if (currentStepIndex == -1)
         {
-            Debug.Log("[DayController] Мысли после находки закрыты.");
+            currentStepIndex = 0;
         }
-        else
+        else if (currentStepIndex < steps.Length)
         {
-            Debug.Log("[DayController] Мысли закрыты. Продолжаем...");
+            currentStepIndex++;
         }
+
+        UpdateInteractables();
+
+        if (currentStepIndex == steps.Length)
+        {
+            UIManager.Instance.FadeToWhite();
+        }
+
+        UIManager.Instance.HideAllPanels();
+    }
+
+    public void OnDoorInteract()
+    {
+        UIManager.Instance.ShowThought(finalThought);
     }
 
     private void UpdateInteractables()
     {
-        SetState(tableInteractable, CurrentPhase == Phase.Translation);
-        SetState(itemInteractable, CurrentPhase == Phase.FindItem);
-        SetState(bedInteractable, CurrentPhase == Phase.SleepReady);
+        SetInteractableState(deskInteractable, false);
+        SetInteractableState(doorInteractable, false);
+        foreach (var step in steps) SetInteractableState(step.itemInteractable, false);
+
+        if (currentStepIndex == -1) return;
+
+        if (currentStepIndex < steps.Length)
+            SetInteractableState(deskInteractable, true);
+        else
+            SetInteractableState(doorInteractable, true);
     }
 
-    private void SetState(Interactable obj, bool active)
+    private void SetInteractableState(Interactable obj, bool active)
     {
         if (obj == null) return;
         obj.enabled = active;

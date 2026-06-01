@@ -15,7 +15,7 @@ public class GameManager : MonoBehaviour
 
     public void StartNewGame()
     {
-        Debug.Log(" КНОПКА НАЖАТА! START NEW GAME!"); 
+        Debug.Log(" КНОПКА НАЖАТА! START NEW GAME!");
 
         if (UIManager.Instance == null)
         {
@@ -23,43 +23,29 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        Debug.Log(" [GameManager] UIManager найден. Скрываем меню...");
         UIManager.Instance.HideAllPanels();
-
-        Debug.Log("[GameManager] Запуск Day 1...");
         StartDay1();
     }
+
     public void StartDay1()
     {
-        Debug.Log(" [GameManager] StartDay1 вызван.");
+        Debug.Log("[GameManager] StartDay1 вызван.");
 
-       
-        var player = FindFirstObjectByType<PlayerController2D>();
+        var player = FindObjectOfType<PlayerController2D>();
         if (player != null)
         {
             player.SetCanMove(false);
-            Debug.Log("[GameManager] Игрок ЗАБЛОКИРОВАН.");
         }
 
-        
         if (dayController != null)
         {
-            dayController.gameObject.SetActive(true);  
+            dayController.gameObject.SetActive(true);
             dayController.enabled = true;
-            Debug.Log(" [GameManager] DayController включен.");
         }
-        else
-        {
-            Debug.LogError(" [GameManager] DayController НЕ НАЗНАЧЕН!");
-        }
-
-        Debug.Log(" [GameManager] Показываю мысль...");
-        UIManager.Instance.ShowThought("Опять мне снилась жена... Пора просыпаться.");
     }
 
     public void OnDayComplete()
     {
-        Debug.Log("[GameManager] Day Complete. Loading next...");
-     
+        Debug.Log("[GameManager] Day Complete.");
     }
 }
