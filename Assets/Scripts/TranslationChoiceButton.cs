@@ -10,14 +10,6 @@ public class TranslationChoiceButton : MonoBehaviour
 
     private TranslationScreenUI manager;
     private bool isCorrect;
-    private Color originalColor;
-
-   
-    private void Awake()
-    {
-        if (label != null)
-            originalColor = label.color;
-    }
 
     public void Setup(TranslationScreenUI mgr, string text, bool correct)
     {
@@ -26,8 +18,7 @@ public class TranslationChoiceButton : MonoBehaviour
 
         if (label != null)
         {
-            
-            label.color = originalColor;
+            label.color = Color.black;
             label.text = text;
         }
 
@@ -41,20 +32,13 @@ public class TranslationChoiceButton : MonoBehaviour
 
     private void OnButtonClick()
     {
-        Debug.Log($"[ChoiceButton] Нажата: '{label?.text}', Правильно: {isCorrect}");
-
-        if (label != null)
+        if (label != null && !isCorrect)
         {
-            if (!isCorrect)
-            {
-                label.color = Color.red;
-                var shake = GetComponent<ButtonShakeEffect>();
-                if (shake != null) shake.Shake();
-            }
-           
+            label.color = Color.red;
+            var shake = GetComponent<ButtonShakeEffect>();
+            if (shake != null) shake.Shake();
         }
 
-        if (manager != null)
-            manager.OnChoiceSelected(label?.text ?? "", isCorrect);
+        manager?.OnChoiceSelected(label?.text ?? "", isCorrect);
     }
 }

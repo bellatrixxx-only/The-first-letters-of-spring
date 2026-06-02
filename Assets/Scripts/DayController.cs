@@ -20,7 +20,7 @@ public class DayController : MonoBehaviour
     public Interactable deskInteractable;
     public Interactable doorInteractable;
 
-    [Header("References")] 
+    [Header("References")]
     [SerializeField] private TranslationScreenUI translationPanelRef;
 
     [Header("Texts")]
@@ -28,6 +28,7 @@ public class DayController : MonoBehaviour
     [TextArea] public string finalThought = "Я открываю дверь... и вижу свет.";
 
     private int currentStepIndex = -1;
+    private bool isWaitingForItemFind = false;
 
     private void Start()
     {
@@ -43,7 +44,7 @@ public class DayController : MonoBehaviour
         {
             if (translationPanelRef == null)
             {
-                Debug.LogError("❌ translationPanelRef не назначен в Инспекторе DayController!");
+                Debug.LogError("[DayController] translationPanelRef не назначен в Инспекторе!");
                 return;
             }
 
@@ -52,7 +53,7 @@ public class DayController : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning($" [DayController] Индекс вне диапазона: {currentStepIndex}");
+            Debug.LogWarning($"[DayController] Индекс вне диапазона: {currentStepIndex}");
         }
     }
 
@@ -60,9 +61,10 @@ public class DayController : MonoBehaviour
     {
         if (currentStepIndex >= 0 && currentStepIndex < steps.Length)
         {
-            
             SetInteractableState(deskInteractable, false);
             SetInteractableState(steps[currentStepIndex].itemInteractable, true);
+
+            isWaitingForItemFind = true;
 
             if (!string.IsNullOrEmpty(steps[currentStepIndex].hintThought))
             {
@@ -70,7 +72,7 @@ public class DayController : MonoBehaviour
             }
             else
             {
-
+                isWaitingForItemFind = false;
                 UIManager.Instance.HideAllPanels();
             }
         }
@@ -80,13 +82,14 @@ public class DayController : MonoBehaviour
     {
         if (currentStepIndex >= 0 && currentStepIndex < steps.Length)
         {
+            isWaitingForItemFind = false;
             UIManager.Instance.ShowThought(steps[currentStepIndex].thoughtAfterFind);
         }
     }
 
     public void OnThoughtClosed()
     {
-        Debug.Log($"[DayController] OnThoughtClosed вызван. Текущий индекс: {currentStepIndex}");
+        Debug.Log($"[DayController] OnThoughtClosed. Index: {currentStepIndex}, WaitingForItem: {isWaitingForItemFind}");
 
         var player = FindObjectOfType<PlayerController2D>();
         if (player != null)
@@ -97,17 +100,21 @@ public class DayController : MonoBehaviour
         if (currentStepIndex == -1)
         {
             currentStepIndex = 0;
+            UpdateInteractables();
         }
-        else if (currentStepIndex < steps.Length)
+        else if (isWaitingForItemFind)
+        {
+            isWaitingForItemFind = false;
+        }
+        else
         {
             currentStepIndex++;
-        }
+            UpdateInteractables();
 
-        UpdateInteractables();
-
-        if (currentStepIndex == steps.Length)
-        {
-            UIManager.Instance.FadeToWhite();
+            if (currentStepIndex > steps.Length)
+            {
+                UIManager.Instance.FadeToWhite();
+            }
         }
 
         UIManager.Instance.HideAllPanels();

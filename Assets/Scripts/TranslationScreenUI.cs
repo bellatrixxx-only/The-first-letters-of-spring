@@ -10,12 +10,10 @@ public class TranslationScreenUI : MonoBehaviour
     [SerializeField] private TMP_Text textResult;
     [SerializeField] private TranslationChoiceButton[] choiceButtons;
 
-   
     public void Show()
     {
-     
+        gameObject.SetActive(true);
     }
-
     public void SetupStep(DayController.DayStep step)
     {
         if (textOriginal != null) textOriginal.text = step.translationOriginal;
@@ -24,25 +22,24 @@ public class TranslationScreenUI : MonoBehaviour
         if (textResult != null)
         {
             textResult.text = hint;
-            textResult.color = new Color(0.5f, 0.5f, 0.5f);
+           
         }
 
-      
-        var options = new System.Collections.Generic.List<(string text, bool isCorrect)>();
-        options.Add((step.translationCorrect, true));
-        options.Add((step.wrongOption1, false));
-        options.Add((step.wrongOption2, false));
-
-        
-        for (int i = 0; i < options.Count; i++)
+        var options = new List<(string text, bool isCorrect)>
         {
-            int randomIndex = UnityEngine.Random.Range(0, options.Count);
+            (step.translationCorrect, true),
+            (step.wrongOption1, false),
+            (step.wrongOption2, false)
+        };
+
+        for (int i = options.Count - 1; i > 0; i--)
+        {
+            int j = UnityEngine.Random.Range(0, i + 1);
             var temp = options[i];
-            options[i] = options[randomIndex];
-            options[randomIndex] = temp;
+            options[i] = options[j];
+            options[j] = temp;
         }
 
-      
         for (int i = 0; i < choiceButtons.Length; i++)
         {
             if (choiceButtons[i] != null && i < options.Count)
@@ -67,21 +64,12 @@ public class TranslationScreenUI : MonoBehaviour
 
     public void OnChoiceSelected(string chosenText, bool isCorrect)
     {
-        if (textResult != null)
+        if (isCorrect)
         {
-            if (isCorrect)
-            {
-                var dayCtrl = FindObjectOfType<DayController>();
-                if (dayCtrl != null)
-                    dayCtrl.OnTranslationComplete();
+            var dayCtrl = FindObjectOfType<DayController>();
+            dayCtrl?.OnTranslationComplete();
 
-                Invoke(nameof(Hide), 1f);
-            }
-            else
-            {
-                textResult.text = "Смысл ускользает...";
-                textResult.color = Color.red;
-            }
+            Hide();
         }
     }
 

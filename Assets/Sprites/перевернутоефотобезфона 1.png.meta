@@ -1,11 +1,19 @@
 fileFormatVersion: 2
-guid: 44f51b07acf2e164cbafe19e4cd55d9c
+guid: 845a8c3a893a7194bbbaa5c949c00a52
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4512211488526422324
-    second: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435
-      \u0444\u043E\u0442\u043E_0"
+      213: -5020522442477926947
+    second: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+      1_0"
+  - first:
+      213: -5782980815388676696
+    second: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+      1_1"
+  - first:
+      213: -8536045759823941810
+    second: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+      1_2"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -47,7 +55,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -114,14 +122,14 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435
-        \u0444\u043E\u0442\u043E_0"
+      name: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+        1_0"
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 42
-        height: 49
+        y: 9
+        width: 1762
+        height: 1854
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +138,54 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 431dd0d21789e9e30800000000000000
-      internalID: 4512211488526422324
+      spriteID: dd50a3d3075835ab0800000000000000
+      internalID: -5020522442477926947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+        1_1"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 137
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adebd38699bebfa0800000000000000
+      internalID: -5782980815388676696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430
+        1_2"
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 0
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fe63b7b9fd98980800000000000000
+      internalID: -8536045759823941810
       vertices: []
       indices: 
       edges: []
@@ -140,7 +194,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +204,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435 \u0444\u043E\u0442\u043E_0": 4512211488526422324
+      "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430 1_0": -5020522442477926947
+      "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430 1_1": -5782980815388676696
+      "\u043F\u0435\u0440\u0435\u0432\u0435\u0440\u043D\u0443\u0442\u043E\u0435\u0444\u043E\u0442\u043E\u0431\u0435\u0437\u0444\u043E\u043D\u0430 1_2": -8536045759823941810
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

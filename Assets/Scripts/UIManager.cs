@@ -1,6 +1,7 @@
 ﻿using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using System.Collections;
 
 public class UIManager : MonoBehaviour
 {
@@ -18,6 +19,10 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TMP_Text thoughtText;
     [SerializeField] private GameObject continueHint;
 
+    [Header("Outro")]
+    [SerializeField] private OutroSequence outroSequence;
+    [TextArea] public string outroMessage = "Мой свет, моя тишина. Спасибо, что нашёл меня. Я всегда была рядом.";
+
     private void Awake()
     {
         if (Instance == null) Instance = this;
@@ -34,7 +39,10 @@ public class UIManager : MonoBehaviour
             Debug.Log("[UIManager] MainMenu активирован.");
         }
     }
-
+    public GameObject GetIntroPanel()
+    {
+        return introPanel;
+    }
     public void HideAllPanels()
     {
         if (mainMenuPanel != null) mainMenuPanel.SetActive(false);
@@ -123,29 +131,34 @@ public class UIManager : MonoBehaviour
     public void FadeToWhite()
     {
         Debug.Log("[UIManager] FadeToWhite вызван");
+
         if (whiteOverlay == null)
         {
             Debug.LogError("❌ whiteOverlay не назначен в UIManager!");
             return;
         }
 
-        whiteOverlay.gameObject.SetActive(true);
-        whiteOverlay.color = Color.clear;
-        StartCoroutine(FadeWhiteCoroutine());
+        StartCoroutine(FadeRoutine());
     }
 
-    private System.Collections.IEnumerator FadeWhiteCoroutine()
+    private IEnumerator FadeRoutine()
     {
-        float duration = 2f;
-        for (float t = 0; t < duration; t += Time.deltaTime)
+        float t = 0f;
+        float duration = 3f; 
+
+        while (t < 1f)
         {
-            whiteOverlay.color = new Color(1, 1, 1, t / duration);
+            t += Time.deltaTime / duration;
+            whiteOverlay.color = new Color(1f, 1f, 1f, t);
             yield return null;
         }
+
         whiteOverlay.color = Color.white;
-        Debug.Log("[UIManager] Экран полностью белый. История завершена.");
-        Time.timeScale = 0;
+        Debug.Log("[UIManager] Экран полностью белый. Запуск Outro.");
+
+        if (outroSequence != null)
+        {
+            outroSequence.StartSequence(outroMessage);
+        }
     }
-
-
 }

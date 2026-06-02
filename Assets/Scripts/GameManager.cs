@@ -15,7 +15,7 @@ public class GameManager : MonoBehaviour
 
     public void StartNewGame()
     {
-        Debug.Log(" КНОПКА НАЖАТА! START NEW GAME!");
+        Debug.Log("КНОПКА НАЖАТА! START NEW GAME!");
 
         if (UIManager.Instance == null)
         {
@@ -23,8 +23,19 @@ public class GameManager : MonoBehaviour
             return;
         }
 
+        
         UIManager.Instance.HideAllPanels();
-        StartDay1();
+
+        GameObject introPanel = UIManager.Instance.GetIntroPanel();
+        if (introPanel != null)
+        {
+            introPanel.SetActive(true);
+            Debug.Log("[GameManager] IntroPanel активирован.");
+        }
+        else
+        {
+            Debug.LogWarning("[GameManager] IntroPanel не назначен в UIManager!");
+        }
     }
 
     public void StartDay1()
@@ -42,6 +53,8 @@ public class GameManager : MonoBehaviour
             dayController.gameObject.SetActive(true);
             dayController.enabled = true;
         }
+
+        AudioManager.Instance?.PlayBackgroundMusic();
     }
 
     public void OnDayComplete()

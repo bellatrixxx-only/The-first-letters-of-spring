@@ -3,28 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\\u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0432\u0435\u0441\u043D\u044B\\assets\\scripts\\buttonshakeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\buttonshakeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\\u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0432\u0435\u0441\u043D\u044B\\assets\\scripts\\introsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\introsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\translationscreenui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\translationscreenui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\translationchoicebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\translationchoicebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\translationscreenui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\translationscreenui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\daycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\daycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\translationchoicebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\translationchoicebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\playercontroller2d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,6 +37,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\interactiontooltipui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interactiontooltipui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\buttonshakeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\buttonshakeeffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,11 +54,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 4,
+              "Title": "TranslationScreenUI.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationScreenUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationScreenUI.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationScreenUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TranslationScreenUI.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T07:06:31.281Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T18:25:34.676Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TranslationChoiceButton.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationChoiceButton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationChoiceButton.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationChoiceButton.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TranslationChoiceButton.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T07:09:27.426Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Interactable.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\Interactable.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Interactable.cs",
@@ -63,99 +110,86 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "TranslationChoiceButton.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationChoiceButton.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationChoiceButton.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationChoiceButton.cs",
-              "RelativeToolTip": "Assets\\Scripts\\TranslationChoiceButton.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAUwDgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "IntroSequence.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\IntroSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\IntroSequence.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\IntroSequence.cs",
+              "RelativeToolTip": "Assets\\Scripts\\IntroSequence.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T07:09:27.426Z",
-              "IsPinned": true
+              "WhenOpened": "2026-06-02T17:41:32.036Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:18:58.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "ButtonShakeEffect.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\ButtonShakeEffect.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ButtonShakeEffect.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\ButtonShakeEffect.cs",
               "RelativeToolTip": "Assets\\Scripts\\ButtonShakeEffect.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowAoAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T17:34:45.959Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-31T17:34:45.959Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TranslationScreenUI.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationScreenUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationScreenUI.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationScreenUI.cs",
-              "RelativeToolTip": "Assets\\Scripts\\TranslationScreenUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-31T07:06:31.281Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "InteractionTooltipUI.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\InteractionTooltipUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\InteractionTooltipUI.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\InteractionTooltipUI.cs",
               "RelativeToolTip": "Assets\\Scripts\\InteractionTooltipUI.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAkwC8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwC8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T06:40:35.999Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "PlayerController2D.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\PlayerController2D.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController2D.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\PlayerController2D.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerController2D.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAkwGEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAcwGIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T18:25:58.651Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GameManager.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\GameManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\GameManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAswEAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T18:25:34.676Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "UIManager.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\UIManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\UIManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAkwHYAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T18:23:38.231Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "DayController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\DayController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DayController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\DayController.cs",
               "RelativeToolTip": "Assets\\Scripts\\DayController.cs",
-              "ViewState": "AgIAAEAAAAAAAAAAAAAkwGcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T18:24:25.999Z"
             }
