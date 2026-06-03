@@ -251,10 +251,13 @@ MonoBehaviour:
   thoughtText: {fileID: 618119634}
   continueHint: {fileID: 243947839}
   outroSequence: {fileID: 2034511122}
-  outroMessage: "\u041C\u043E\u0439 \u0441\u0432\u0435\u0442, \u043C\u043E\u044F
-    \u0442\u0438\u0448\u0438\u043D\u0430. \u0421\u043F\u0430\u0441\u0438\u0431\u043E,
-    \u0447\u0442\u043E \u043D\u0430\u0448\u0451\u043B \u043C\u0435\u043D\u044F. \u042F
-    \u0432\u0441\u0435\u0433\u0434\u0430 \u0431\u044B\u043B\u0430 \u0440\u044F\u0434\u043E\u043C."
+  outroMessage: "\u041C\u0438\u043B\u044B\u0439, \u044F \u0433\u043E\u0440\u0436\u0443\u0441\u044C
+    \u0442\u043E\u0431\u043E\u0439. \u0422\u044B \u043D\u0430\u0448\u0435\u043B \u0432
+    \u0441\u0435\u0431\u0435 \u0441\u0438\u043B\u044B \u0432\u044B\u0439\u0442\u0438
+    \u0438\u0437 \u0441\u0432\u043E\u0435\u0433\u043E \u043F\u0440\u043E\u0441\u0442\u0440\u0430\u043D\u0441\u0442\u0432\u0430,
+    \u043D\u0430\u0441\u043B\u0430\u0434\u0438\u0441\u044C \u0432\u0435\u0441\u043D\u043E\u0439
+    \u0442\u0430\u043A\u0436\u0435, \u043A\u0430\u043A \u043C\u044B \u043D\u0430\u0441\u043B\u0430\u0436\u0434\u0430\u043B\u0438\u0441\u044C
+    \u0432\u043C\u0435\u0441\u0442\u0435. \u041B\u044E\u0431\u043B\u044E \u0442\u0435\u0431\u044F. "
   whiteOverlay: {fileID: 2134302112}
 --- !u!114 &118951171
 MonoBehaviour:
@@ -418,8 +421,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -150}
-  m_SizeDelta: {x: 445, y: 80}
+  m_AnchoredPosition: {x: 0, y: -180}
+  m_SizeDelta: {x: 554, y: 140}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &148227279
 MonoBehaviour:
@@ -519,8 +522,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 2253486271494765303, guid: 6139c318a29064944afd0a5ac66765ff, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -644,7 +647,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 2253486271494765303, guid: 6139c318a29064944afd0a5ac66765ff, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -729,7 +732,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.35660434, y: 0.24790835}
+  m_Offset: {x: 0.62725663, y: -0.35622597}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -739,7 +742,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.76795244, y: 0.5551276}
+  m_Size: {x: 1.309257, y: 1.7633963}
   m_EdgeRadius: 0
 --- !u!114 &155323851
 MonoBehaviour:
@@ -909,7 +912,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5.86
+  orthographic size: 5.6
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -966,8 +969,8 @@ Transform:
   m_GameObject: {fileID: 175216837}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.64, y: -5.5123, z: 0}
-  m_LocalScale: {x: 0.20299266, y: 0.1383598, z: 0.20299266}
+  m_LocalPosition: {x: 2.1302, y: -5.1532, z: 0}
+  m_LocalScale: {x: 0.15991054, y: 0.10228109, z: 0.15403436}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 867222793}
@@ -1021,7 +1024,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 6620394930128694863, guid: 3562984a41bde47488df24ab6cf1acf1, type: 3}
+  m_Sprite: {fileID: -7517103478241140317, guid: 794cf844543d1414eb2dc551bdd8d750, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1056,7 +1059,7 @@ Transform:
   m_GameObject: {fileID: 210337513}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.67, z: 0}
+  m_LocalPosition: {x: -2.64, y: -0.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1604,7 +1607,7 @@ Transform:
   m_GameObject: {fileID: 299839758}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.62461, y: -0.93495, z: 0}
+  m_LocalPosition: {x: 3.88, y: -0.32, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1857,7 +1860,7 @@ Transform:
   m_GameObject: {fileID: 452360787}
   serializedVersion: 2
   m_LocalRotation: {x: 0.27587727, y: -0, z: -0, w: 0.96119297}
-  m_LocalPosition: {x: 2.30711, y: -1.72, z: 1.645904}
+  m_LocalPosition: {x: 0.89, y: -1.72, z: 1.645904}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1902,21 +1905,29 @@ EdgeCollider2D:
   m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
   m_Points:
-  - {x: -0.18503249, y: -1.8211399}
-  - {x: -0.1850326, y: -1.8028103}
-  - {x: -0.16156054, y: -1.7890607}
+  - {x: -0.6155788, y: -2.2315936}
+  - {x: -0.62147677, y: -2.2271776}
+  - {x: -0.8693079, y: -1.7751471}
   - {x: -4.5642977, y: -1.8492652}
+  - {x: -4.7162123, y: -1.8588654}
+  - {x: -4.8386683, y: -2.007773}
+  - {x: -5.2896476, y: -2.448992}
+  - {x: -5.5469046, y: -2.768499}
+  - {x: -5.812437, y: -3.1990943}
   - {x: -5.830614, y: -3.3724375}
   - {x: -5.7141304, y: -3.746656}
   - {x: -2.8176756, y: -3.7001634}
   - {x: 0.048760295, y: -3.799827}
-  - {x: 1.1251943, y: -3.713368}
-  - {x: 1.214947, y: -3.3531923}
-  - {x: 0.19928837, y: -2.2295623}
-  - {x: 0.17587686, y: -2.206077}
-  - {x: -0.011605978, y: -2.0155385}
-  - {x: -0.090541124, y: -1.8365594}
-  - {x: -0.15759015, y: -1.7831618}
+  - {x: 0.1007638, y: -3.4264}
+  - {x: 0.16163325, y: -3.11551}
+  - {x: 0.00030338764, y: -2.8763237}
+  - {x: -0.090363085, y: -2.7324994}
+  - {x: -0.2548495, y: -2.626102}
+  - {x: -0.29629648, y: -2.5325654}
+  - {x: -0.5326248, y: -2.3516293}
+  - {x: -0.7118661, y: -2.1167908}
+  - {x: -0.9280421, y: -1.8156891}
+  - {x: -0.74148166, y: -2.0196943}
   m_AdjacentStartPoint: {x: 0, y: 0}
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
@@ -2101,7 +2112,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -10.640001, y: -1.207428}
+  m_Offset: {x: -10.258695, y: -1.207428}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2111,7 +2122,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5968895, y: 10.581568}
+  m_Size: {x: 1.3595028, y: 10.581568}
   m_EdgeRadius: 0
 --- !u!61 &557715341
 BoxCollider2D:
@@ -2147,7 +2158,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -3.0677018, y: -6.603712}
+  m_Offset: {x: -3.0677018, y: -5.9682016}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2157,7 +2168,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 15.749316, y: 0.28543854}
+  m_Size: {x: 15.749316, y: 1.5564599}
   m_EdgeRadius: 0
 --- !u!61 &557715342
 BoxCollider2D:
@@ -2193,7 +2204,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 8.104164, y: -6.468293}
+  m_Offset: {x: 7.430523, y: -5.972595}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2203,7 +2214,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.4916916, y: 0.60512733}
+  m_Size: {x: 3.838974, y: 1.5965233}
   m_EdgeRadius: 0
 --- !u!61 &557715343
 BoxCollider2D:
@@ -2239,7 +2250,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 9.549704, y: -1.0135298}
+  m_Offset: {x: 9.054005, y: -1.0135298}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2249,7 +2260,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3811617, y: 11.14469}
+  m_Size: {x: 1.3725576, y: 11.14469}
   m_EdgeRadius: 0
 --- !u!61 &557715344
 BoxCollider2D:
@@ -2285,7 +2296,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.73404026, y: 4.389854}
+  m_Offset: {x: -0.73404026, y: 4.097519}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2295,7 +2306,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 20.142641, y: 0.56821156}
+  m_Size: {x: 20.142641, y: 1.1528811}
   m_EdgeRadius: 0
 --- !u!1 &560549378
 GameObject:
@@ -2323,7 +2334,7 @@ Transform:
   m_GameObject: {fileID: 560549378}
   serializedVersion: 2
   m_LocalRotation: {x: 0.0064957626, y: 0.0051219533, z: 0.6191553, w: 0.7852251}
-  m_LocalPosition: {x: -9.262, y: -0.415, z: 0.02}
+  m_LocalPosition: {x: -8.95, y: -0.01, z: 0.02}
   m_LocalScale: {x: 0.038593143, y: 0.038593143, z: 0.038593143}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3285,7 +3296,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 2253486271494765303, guid: 6139c318a29064944afd0a5ac66765ff, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3924,16 +3935,16 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 1709665501
-  m_SortingLayer: 2
+  m_SortingLayerID: 930207969
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 5832d40ae35325e4fb7336f0c5827c9c, type: 3}
+  m_Sprite: {fileID: 3316567531206588076, guid: b40a7c0cc5d4ee24794311a3f4dc3711, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 19.5, y: 10.8}
+  m_Size: {x: 19.2, y: 10.8}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -4006,7 +4017,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 4.697932, y: -5.4835157}
+  m_Offset: {x: 2.121952, y: -4.989348}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -4016,7 +4027,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.8582354, y: 0.76055956}
+  m_Size: {x: 3.84657, y: 1.4124403}
   m_EdgeRadius: 0
 --- !u!1 &890364207
 GameObject:
@@ -4804,8 +4815,8 @@ Transform:
   m_GameObject: {fileID: 1276419087}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.009799005, w: 0.999952}
-  m_LocalPosition: {x: -2.3, y: -3.12, z: 0}
-  m_LocalScale: {x: 0.2893, y: 0.24393776, z: 0.2893}
+  m_LocalPosition: {x: -2.8047, y: -2.9731, z: -0.0919}
+  m_LocalScale: {x: 0.24795903, y: 0.20907906, z: 0.24795903}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 452360788}
@@ -4953,8 +4964,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -5024,7 +5035,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1289343130
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5060,9 +5071,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IntroSequence
   textField: {fileID: 662597011}
   introTexts:
-  - "\u041E\u0433\u043E \u0447\u0442\u043E \u0436\u0435"
-  - "\u0412\u0430\u0443 \u043D\u0430\u0434\u043E \u0436\u0435"
-  - "\u0423\u0432\u0438\u0432\u0438 \u0436\u0435 "
+  - "\u041C\u0438\u043B\u044B\u0439, \u0434\u043E\u0440\u043E\u0433\u043E\u0439 \u043C\u043E\u0439,
+    \u044F \u0437\u043D\u0430\u044E \u0438 \u0432\u0438\u0436\u0443 \u0447\u0442\u043E
+    \u0441 \u0442\u043E\u0431\u043E\u0439 \u043F\u0440\u043E\u0438\u0441\u0445\u043E\u0434\u0438\u0442,
+    \u0447\u0443\u0432\u0441\u0442\u0432\u0443\u044E \u0447\u0442\u043E \u0436\u0438\u0437\u043D\u044C
+    \u0442\u0432\u043E\u044F \u043F\u0440\u043E\u0445\u043E\u0434\u0438\u0442 \u043C\u0438\u043C\u043E\u2026"
+  - "\u042F \u043D\u0435 \u0445\u043E\u0447\u0443, \u0447\u0442\u043E\u0431\u044B
+    \u0442\u044B \u0442\u0430\u043A \u0441\u0438\u043B\u044C\u043D\u043E \u043F\u0435\u0440\u0435\u0436\u0438\u0432\u0430\u043B
+    \u0438\u0437-\u0437\u0430 \u0442\u043E\u0433\u043E \u0447\u0442\u043E \u043C\u0435\u043D\u044F
+    \u0431\u043E\u043B\u044C\u0448\u0435 \u043D\u0435\u0442 \u0440\u044F\u0434\u043E\u043C,
+    \u043D\u043E \u044F \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430 \u0432\u043E
+    \u0432\u0441\u0435\u043C \u0447\u0442\u043E \u0442\u0435\u0431\u044F \u043E\u043A\u0440\u0443\u0436\u0430\u0435\u0442. "
+  - "\u0417\u043D\u0430\u044E, \u0442\u044B \u0432\u043D\u043E\u0432\u044C \u043E\u0431\u0440\u0435\u0442\u0435\u0448\u044C
+    \u0440\u0430\u0434\u043E\u0441\u0442\u044C \u0436\u0438\u0437\u043D\u0438, \u0432\u044B\u0439\u0434\u0435\u0448\u044C
+    \u0438\u0437 \u0442\u043E\u0433\u043E \u0432 \u0447\u0435\u043C \u0437\u0430\u043C\u043A\u043D\u0443\u043B\u0441\u044F.
+    \u0422\u0432\u043E\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u043F\u043E\u043C\u043D\u0438\u0442
+    \u0442\u0435\u0431\u0435 \u043E \u043D\u0430\u0441 \u0438 \u043E \u0442\u043E\u0439
+    \u0441\u0430\u043C\u043E\u0439 \u0432\u0435\u0441\u043D\u0435.."
   typingSpeed: 0.05
 --- !u!114 &1289343132
 MonoBehaviour:
@@ -5249,7 +5274,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.09945083, y: -0.071825504}
+  m_Offset: {x: -2.6438882, y: 0.7482823}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -5259,7 +5284,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.0166097, y: 0.856349}
+  m_Size: {x: 2.8205457, y: 0.81429267}
   m_EdgeRadius: 0
 --- !u!114 &1307736451
 MonoBehaviour:
@@ -5347,7 +5372,7 @@ Transform:
   m_GameObject: {fileID: 1354338296}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -11.9, y: -2.35, z: 0}
+  m_LocalPosition: {x: -11.46, y: -2.35, z: 0}
   m_LocalScale: {x: 0.18109407, y: 0.18109407, z: 0.18109407}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5438,7 +5463,7 @@ Transform:
   m_GameObject: {fileID: 1443441286}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.05, y: -1.02959, z: 0}
+  m_LocalPosition: {x: 1.62, y: -1.23, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5684,8 +5709,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -5821,8 +5846,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -6255,7 +6280,7 @@ Transform:
   m_GameObject: {fileID: 1592326866}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.58, y: -1.22799, z: 0}
+  m_LocalPosition: {x: 0.87, y: -1.22799, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6606,8 +6631,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0, y: 150}
-  m_SizeDelta: {x: 445, y: 80}
+  m_AnchoredPosition: {x: 2.5981, y: 180}
+  m_SizeDelta: {x: 554.1152, y: 140}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1786743360
 MonoBehaviour:
@@ -6695,8 +6720,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 2253486271494765303, guid: 6139c318a29064944afd0a5ac66765ff, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -6756,7 +6781,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 445, y: 80}
+  m_SizeDelta: {x: 554, y: 140}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1822422446
 MonoBehaviour:
@@ -6856,8 +6881,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Sprite: {fileID: 2253486271494765303, guid: 6139c318a29064944afd0a5ac66765ff, type: 3}
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -6893,7 +6918,7 @@ Transform:
   m_GameObject: {fileID: 1837561036}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.34, y: -2.15, z: 0}
+  m_LocalPosition: {x: -2.55, y: -2.15, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -6934,7 +6959,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.03870821, y: 0.28256285}
+  m_Offset: {x: -0.29831177, y: 0.28256285}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -6944,7 +6969,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.379257, y: 0.4348743}
+  m_Size: {x: 3.8600502, y: 0.4348743}
   m_EdgeRadius: 0
 --- !u!114 &1837561039
 MonoBehaviour:
@@ -7216,8 +7241,8 @@ Transform:
   m_GameObject: {fileID: 1869203746}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.08, y: 2.5077, z: 0}
-  m_LocalScale: {x: 0.27023774, y: 0.28602967, z: 0.27023774}
+  m_LocalPosition: {x: -7.47, y: 2.6, z: 0}
+  m_LocalScale: {x: 0.2359716, y: 0.2497611, z: 0.2359716}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1544445819}
@@ -7328,96 +7353,143 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DayController
   steps:
   - itemName: "\u0424\u043E\u0442\u043E \u043D\u0430 \u0441\u0442\u043E\u043B\u0435"
-    translationOriginal: The first thaw comes quietly.
-    translationCorrect: "\u041F\u0435\u0440\u0432\u0430\u044F \u043E\u0442\u0442\u0435\u043F\u0435\u043B\u044C
-      \u043F\u0440\u0438\u0445\u043E\u0434\u0438\u0442 \u0442\u0438\u0445\u043E."
-    wrongOption1: "\u0412\u0442\u043E\u0440\u0430\u044F \u0432\u0435\u0441\u043D\u0430
-      \u0448\u0443\u043C\u0438\u0442 \u0433\u0440\u043E\u043C\u043A\u043E."
-    wrongOption2: "\u0422\u0440\u0435\u0442\u0438\u0439 \u0441\u043D\u0435\u0433
-      \u043F\u0430\u0434\u0430\u0435\u0442 \u0443\u0442\u0440\u043E\u043C."
+    translationOriginal: The glass is cracked, but her smile remains.
+    translationCorrect: "\u0421\u0442\u0435\u043A\u043B\u043E \u0442\u0440\u0435\u0441\u043D\u0443\u043B\u043E,
+      \u043D\u043E \u0443\u043B\u044B\u0431\u043A\u0430 \u043E\u0441\u0442\u0430\u043B\u0430\u0441\u044C."
+    wrongOption1: "\u0424\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u044F \u0443\u043F\u0430\u043B\u0430
+      \u0438 \u0440\u0430\u0437\u0431\u0438\u043B\u0430\u0441\u044C."
+    wrongOption2: "\u041E\u043A\u043D\u043E \u043E\u0442\u043A\u0440\u044B\u0442\u043E,
+      \u0438 \u0434\u0443\u0435\u0442 \u0445\u043E\u043B\u043E\u0434."
     hintThought: "\u042D\u0442\u043E \u0444\u043E\u0442\u043E... \u043A\u0430\u0436\u0435\u0442\u0441\u044F,
       \u044F \u0432\u0438\u0434\u0435\u043B \u0435\u0433\u043E \u043D\u0430 \u0441\u0442\u043E\u043B\u0435"
-    thoughtAfterFind: "\u042D\u0442\u043E \u0444\u043E\u0442\u043E... \u041C\u044B
-      \u0431\u044B\u043B\u0438 \u0442\u0430\u043A \u0441\u0447\u0430\u0441\u0442\u043B\u0438\u0432\u044B
-      \u0442\u043E\u0433\u0434\u0430."
+    thoughtAfterFind: "\u042D\u0442\u043E \u0444\u043E\u0442\u043E, \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0435
+      \u0444\u043E\u0442\u043E... \u041C\u044B \u0431\u044B\u043B\u0438 \u0442\u0430\u043A
+      \u0441\u0447\u0430\u0441\u0442\u043B\u0438\u0432\u044B \u0442\u043E\u0433\u0434\u0430.
+      \u0415\u0435 \u0443\u043B\u044B\u0431\u043A\u0430, \u044F \u0441\u043A\u0443\u0447\u0430\u044E.
+      \u041D\u0430\u0434\u043E \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0442\u044C
+      \u0440\u0430\u0431\u043E\u0442\u0443. "
     itemInteractable: {fileID: 155323851}
   - itemName: "\u041A\u043D\u0438\u0433\u0430 \u0441\u0442\u0438\u0445\u043E\u0432"
-    translationOriginal: Her verses whispered in the wind.
-    translationCorrect: "\u0415\u0451 \u0441\u0442\u0438\u0445\u0438 \u0448\u0435\u043F\u0442\u0430\u043B\u0438
-      \u043D\u0430 \u0432\u0435\u0442\u0440\u0443."
-    wrongOption1: "\u0415\u0451 \u043F\u0435\u0441\u043D\u0438 \u043F\u0435\u043B\u0438
-      \u0432 \u0442\u0438\u0448\u0438\u043D\u0435."
-    wrongOption2: "\u0415\u0451 \u0441\u043B\u043E\u0432\u0430 \u0437\u0432\u0443\u0447\u0430\u043B\u0438
-      \u0432 \u0434\u043E\u043C\u0435."
+    translationOriginal: Her gentle lines always read well in spring.
+    translationCorrect: "\u0415\u0435 \u043D\u0435\u0436\u043D\u044B\u0435 \u0441\u0442\u0440\u043E\u0447\u043A\u0438
+      \u0432\u0441\u0435\u0433\u0434\u0430 \u0448\u043B\u0438 \u0445\u043E\u0440\u043E\u0448\u043E
+      \u0432\u0435\u0441\u043D\u043E\u0439."
+    wrongOption1: "\u0415\u0435 \u0442\u0438\u0445\u0438\u0435 \u0441\u043B\u043E\u0432\u0430
+      \u0437\u0432\u0443\u0447\u0430\u043B\u0438 \u0433\u0440\u0443\u0441\u0442\u043D\u043E
+      \u0437\u0438\u043C\u043E\u0439."
+    wrongOption2: "\u0421\u0442\u0430\u0440\u044B\u0435 \u0437\u0430\u043C\u0435\u0442\u043A\u0438
+      \u0431\u044B\u043B\u0438 \u043D\u0430\u043F\u0438\u0441\u0430\u043D\u044B \u043E\u0441\u0435\u043D\u044C\u044E."
     hintThought: "\u041A\u043D\u0438\u0433\u0430 \u0441 \u0435\u0435 \u0441\u0442\u0438\u0445\u0430\u043C\u0438,
       \u0442\u043E\u0447\u043D\u043E"
     thoughtAfterFind: "\u041E\u043D\u0430 \u043F\u0438\u0441\u0430\u043B\u0430 \u044D\u0442\u0438
       \u0441\u0442\u0438\u0445\u0438 \u043F\u043E \u043D\u043E\u0447\u0430\u043C...
-      \u042F \u043F\u043E\u043C\u043D\u044E."
+      \u041C\u044B \u0431\u0440\u043E\u0441\u0430\u0435\u043C\u0441\u044F \u0432
+      \u043E\u0431\u044A\u044F\u0442\u0438\u044F \u043D\u0430 \u0432\u043E\u043A\u0437\u0430\u043B\u0435,\r\n\u041D\u0435
+      \u0441\u0442\u0435\u0441\u043D\u044F\u044F\u0441\u044C \u0442\u043E\u043B\u043F\u044B,
+      \u0447\u0443\u0436\u0438\u0445 \u0433\u043B\u0430\u0437.... "
     itemInteractable: {fileID: 1837561039}
   - itemName: "\u041F\u043B\u0435\u0434"
-    translationOriginal: The blanket kept her warm.
-    translationCorrect: "\u041F\u043B\u0435\u0434 \u0441\u043E\u0433\u0440\u0435\u0432\u0430\u043B
-      \u0435\u0451."
-    wrongOption1: "\u041E\u0434\u0435\u044F\u043B\u043E \u0443\u043A\u0440\u044B\u0432\u0430\u043B\u043E
-      \u0435\u0451."
-    wrongOption2: "\u0422\u043A\u0430\u043D\u044C \u0437\u0430\u0449\u0438\u0449\u0430\u043B\u0430
-      \u0435\u0451."
+    translationOriginal: Our blanket kept us warm together in cold winters.
+    translationCorrect: "\u041D\u0430\u0448 \u043F\u043B\u0435\u0434 \u0441\u043E\u0433\u0440\u0435\u0432\u0430\u043B
+      \u043D\u0430\u0441 \u0432\u043C\u0435\u0441\u0442\u0435 \u0432 \u0445\u043E\u043B\u043E\u0434\u043D\u044B\u0435
+      \u0437\u0438\u043C\u044B."
+    wrongOption1: "\u041D\u0430\u0448 \u0441\u0442\u0430\u0440\u044B\u0439 \u0448\u0430\u0440\u0444
+      \u0433\u0440\u0435\u043B \u043D\u0430\u0441 \u0432\u0434\u0432\u043E\u0435\u043C
+      \u0432 \u0441\u043D\u0435\u0436\u043D\u044B\u0435 \u043D\u043E\u0447\u0438."
+    wrongOption2: "\u041D\u0430\u0448\u0435 \u043E\u0434\u0435\u044F\u043B\u043E
+      \u0443\u043A\u0440\u044B\u0432\u0430\u043B\u043E \u043D\u0430\u0441 \u0432
+      \u043C\u043E\u0440\u043E\u0437\u043D\u044B\u0435 \u0443\u0442\u0440\u0430."
     hintThought: "\u0415\u0435 \u043B\u044E\u0431\u0438\u043C\u044B\u0439 \u043F\u043B\u0435\u0434..."
     thoughtAfterFind: "\u041E\u043D\u0430 \u0432\u044F\u0437\u0430\u043B\u0430 \u044D\u0442\u043E\u0442
-      \u043F\u043B\u0435\u0434 \u0441\u0430\u043C\u0430... \u041A\u0430\u0436\u0434\u0443\u044E
-      \u0437\u0438\u043C\u0443."
+      \u043F\u043B\u0435\u0434 \u0441\u0430\u043C\u0430... \u041E\u0445 \u0434\u043E
+      \u0441\u0438\u0445 \u043F\u043E\u0440 \u043F\u0430\u0445\u043D\u0435\u0442
+      \u0435\u0435 \u0440\u0443\u043A\u0430\u043C\u0438. \u0422\u0430\u043A, \u043D\u0430\u0434\u043E
+      \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0442\u044C. "
     itemInteractable: {fileID: 506181542}
   - itemName: "\u041A\u0440\u0443\u0436\u043A\u0430"
-    translationOriginal: Her favorite mug, always full.
-    translationCorrect: "\u0415\u0451 \u043B\u044E\u0431\u0438\u043C\u0430\u044F
-      \u043A\u0440\u0443\u0436\u043A\u0430, \u0432\u0441\u0435\u0433\u0434\u0430
-      \u043F\u043E\u043B\u043D\u0430\u044F."
-    wrongOption1: "\u0415\u0451 \u0447\u0430\u0448\u043A\u0430, \u0432\u0441\u0435\u0433\u0434\u0430
-      \u043F\u0443\u0441\u0442\u0430\u044F."
-    wrongOption2: "\u0415\u0451 \u0431\u043E\u043A\u0430\u043B, \u0432\u0441\u0435\u0433\u0434\u0430
-      \u043F\u043E\u043B\u043D\u044B\u0439."
-    hintThought: "\u041B\u044E\u0431\u0438\u043C\u0430\u044F \u043A\u0440\u0443\u0436\u043A\u0430,
-      \u043A\u043E\u0442\u043E\u0440\u0443\u044E \u044F \u0435\u0439 \u043F\u043E\u0434\u0430\u0440\u0438\u043B..."
-    thoughtAfterFind: "\u041E\u043D\u0430 \u043F\u0438\u043B\u0430 \u0447\u0430\u0439
-      \u0438\u0437 \u044D\u0442\u043E\u0439 \u043A\u0440\u0443\u0436\u043A\u0438
-      \u043A\u0430\u0436\u0434\u043E\u0435 \u0443\u0442\u0440\u043E..."
+    translationOriginal: We never skipped our tradition - the tea ceremony.
+    translationCorrect: "\u041C\u044B \u043D\u0438\u043A\u043E\u0433\u0434\u0430
+      \u043D\u0435 \u043F\u0440\u043E\u043F\u0443\u0441\u043A\u0430\u043B\u0438 \u043D\u0430\u0448\u0443
+      \u0442\u0440\u0430\u0434\u0438\u0446\u0438\u044E - \u0447\u0430\u0439\u043D\u0443\u044E
+      \u0446\u0435\u0440\u0435\u043C\u043E\u043D\u0438\u044E."
+    wrongOption1: "\u041C\u044B \u043F\u043E\u0447\u0442\u0438 \u043D\u0435 \u043D\u0430\u0440\u0443\u0448\u0430\u043B\u0438
+      \u043D\u0430\u0448\u0443 \u0442\u0440\u0430\u0434\u0438\u0446\u0438\u044E -
+      \u043A\u043E\u0444\u0435\u0439\u043D\u044B\u0439 \u0440\u0438\u0442\u0443\u0430\u043B.\r\n"
+    wrongOption2: "\u041C\u044B \u0440\u0435\u0434\u043A\u043E \u043F\u0440\u043E\u043F\u0443\u0441\u043A\u0430\u043B\u0438
+      \u043D\u0430\u0448 \u043E\u0431\u044B\u0447\u0430\u0439 - \u0432\u0435\u0447\u0435\u0440\u043D\u0438\u0435
+      \u043F\u0440\u043E\u0433\u0443\u043B\u043A\u0438."
+    hintThought: "\u0425\u043C,\u043A\u0440\u0443\u0436\u043A\u0430, \u043A\u043E\u0442\u043E\u0440\u0443\u044E
+      \u044F \u0435\u0439 \u043F\u043E\u0434\u0430\u0440\u0438\u043B..."
+    thoughtAfterFind: "\u042D\u0442\u043E \u0431\u044B\u043B\u0430 \u0435\u0451 \u043B\u044E\u0431\u0438\u043C\u0430\u044F
+      \u043A\u0440\u0443\u0436\u043A\u0430 \u0438\u0437 \u043F\u043E\u0435\u0437\u0434\u043A\u0438.
+      \u0412\u0438\u0434\u0438\u043C\u043E \u0438 \u043F\u0440\u0430\u0432\u0434\u0430
+      \u0440\u0430\u0431\u043E\u0442\u0430 \u043D\u0430\u043C\u0435\u043A\u0430\u0435\u0442."
     itemInteractable: {fileID: 2034294551}
   - itemName: "\u0421\u0432\u0430\u0434\u0435\u0431\u043D\u043E\u0435 \u0444\u043E\u0442\u043E"
-    translationOriginal: We were happy that day.
-    translationCorrect: "\u041C\u044B \u0431\u044B\u043B\u0438 \u0441\u0447\u0430\u0441\u0442\u043B\u0438\u0432\u044B
-      \u0432 \u0442\u043E\u0442 \u0434\u0435\u043D\u044C."
-    wrongOption1: "\u041C\u044B \u0431\u044B\u043B\u0438 \u0433\u0440\u0443\u0441\u0442\u043D\u044B
-      \u0442\u043E\u0433\u0434\u0430."
-    wrongOption2: "\u041E\u043D\u0438 \u0431\u044B\u043B\u0438 \u0441\u0447\u0430\u0441\u0442\u043B\u0438\u0432\u044B
-      \u0432\u043C\u0435\u0441\u0442\u0435."
-    hintThought: "\u041D\u0430\u0448\u0435 \u043F\u0435\u0440\u0432\u043E\u0435 \u0440\u0430\u0441\u043F\u0435\u0447\u0430\u0442\u0430\u043D\u043D\u043E\u0435
-      \u0444\u043E\u0442\u043E \u0432\u043C\u0435\u0441\u0442\u0435"
+    translationOriginal: Not the wedding dress adorned her so much as her smile and
+      joy.
+    translationCorrect: "\u041D\u0435 \u0441\u0442\u043E\u043B\u044C\u043A\u043E
+      \u0441\u0432\u0430\u0434\u0435\u0431\u043D\u044B\u0439 \u043D\u0430\u0440\u044F\u0434
+      \u0443\u043A\u0440\u0430\u0448\u0430\u043B \u0435\u0435, \u043A\u0430\u043A
+      \u0435\u0435 \u0443\u043B\u044B\u0431\u043A\u0430 \u0438 \u0440\u0430\u0434\u043E\u0441\u0442\u044C."
+    wrongOption1: " \u041D\u0435 \u0442\u043E\u043B\u044C\u043A\u043E \u0442\u043E\u0440\u0436\u0435\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439
+      \u043E\u0431\u0440\u0430\u0437 \u0440\u0430\u0434\u043E\u0432\u0430\u043B \u043C\u0435\u043D\u044F,
+      \u043A\u0430\u043A \u0435\u0435 \u0441\u043C\u0435\u0445 \u0438 \u0441\u0447\u0430\u0441\u0442\u044C\u0435"
+    wrongOption2: "\u041D\u0435 \u0441\u0442\u043E\u043B\u044C \u043F\u044B\u0448\u043D\u044B\u0439
+      \u043A\u043E\u0441\u0442\u044E\u043C \u043C\u0435\u043D\u044F\u043B \u0435\u0451,
+      \u043A\u0430\u043A \u0435\u0451 \u0432\u0437\u0433\u043B\u044F\u0434 \u0438
+      \u043F\u0435\u0447\u0430\u043B\u044C."
+    hintThought: "\u041E\u0445 \u0433\u0434\u0435 \u0436\u0435 \u044D\u0442\u0430
+      \u0444\u043E\u0442\u043E\u0433\u0440\u0430\u0444\u0438\u044F \u0442\u043E,
+      \u043D\u0430\u0434\u043E \u043D\u0430\u0439\u0442\u0438"
     thoughtAfterFind: "\u041D\u0430\u0448\u0430 \u0441\u0432\u0430\u0434\u044C\u0431\u0430...
       \u041A\u0430\u0436\u0435\u0442\u0441\u044F, \u044D\u0442\u043E \u0431\u044B\u043B\u043E
-      \u0432\u0447\u0435\u0440\u0430."
+      \u0432\u0447\u0435\u0440\u0430.  \u042F \u0442\u0430\u043A \u0441\u043A\u0443\u0447\u0430\u044E
+      \u043C\u0438\u043B\u0430\u044F, \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0443
+      \u043F\u0435\u0440\u0435\u0432\u043E\u0434, \u0434\u043E\u0440\u043E\u0433\u0430\u044F.
+      \u041C\u043D\u0435 \u043B\u0435\u0433\u0447\u0435..."
     itemInteractable: {fileID: 212755471}
   - itemName: "\u041F\u0430\u043B\u044C\u0442\u043E"
-    translationOriginal: Her coat still hangs there.
-    translationCorrect: "\u0415\u0451 \u043F\u0430\u043B\u044C\u0442\u043E \u0432\u0441\u0451
-      \u0435\u0449\u0451 \u0432\u0438\u0441\u0438\u0442 \u0442\u0430\u043C."
-    wrongOption1: "\u0415\u0451 \u043F\u043B\u0430\u0442\u044C\u0435 \u0432\u0441\u0451
-      \u0435\u0449\u0451 \u0442\u0430\u043C."
-    wrongOption2: "\u0415\u0451 \u0448\u0430\u0440\u0444 \u0432\u0438\u0441\u0438\u0442
-      \u043D\u0430 \u0432\u0435\u0448\u0430\u043B\u043A\u0435."
-    hintThought: "\u0412\u0435\u0441\u043D\u0430.. \u041F\u0430\u043B\u044C\u0442\u043E,
-      \u043D\u0430\u0434\u043E \u043D\u0430\u0432\u0435\u0440\u043D\u043E\u0435 \u0432\u044B\u0439\u0442\u0438..."
+    translationOriginal: Don't think about clothes, come out, dear, come out, there
+      will be spring, you remember that spring of ours?
+    translationCorrect: "\u041D\u0435 \u0434\u0443\u043C\u0430\u0439 \u043E\u0431
+      \u043E\u0434\u0435\u0436\u0434\u0435, \u0432\u044B\u0439\u0434\u0438, \u0434\u043E\u0440\u043E\u0433\u043E\u0439,
+      \u0432\u044B\u0439\u0434\u0438, \u0442\u0430\u043C \u0431\u0443\u0434\u0435\u0442
+      \u0432\u0435\u0441\u043D\u0430, \u0442\u044B \u0432\u0435\u0434\u044C \u043F\u043E\u043C\u043D\u0438\u0448\u044C
+      \u0442\u0443 \u043D\u0430\u0448\u0443 \u0432\u0435\u0441\u043D\u0443?"
+    wrongOption1: "\u041D\u0435 \u0434\u0443\u043C\u0430\u0439 \u043E \u043F\u0430\u043B\u044C\u0442\u043E,
+      \u043E\u0441\u0442\u0430\u043D\u044C\u0441\u044F, \u043C\u0438\u043B\u044B\u0439,
+      \u043E\u0441\u0442\u0430\u043D\u044C\u0441\u044F, \u0442\u0443\u0442 \u0431\u0443\u0434\u0435\u0442
+      \u043C\u0435\u0442\u0435\u043B\u044C, \u0442\u044B \u0436\u0435 \u043D\u0435
+      \u0437\u0430\u0431\u044B\u043B \u0442\u0443 \u0437\u0438\u043C\u0443?"
+    wrongOption2: "\u041D\u0435 \u0434\u0443\u043C\u0430\u0439 \u043E \u043A\u0443\u0440\u0442\u043A\u0435,
+      \u0432\u0435\u0440\u043D\u0438\u0441\u044C, \u0440\u043E\u0434\u043D\u043E\u0439,
+      \u0432\u0435\u0440\u043D\u0438\u0441\u044C, \u0437\u0434\u0435\u0441\u044C
+      \u0431\u0443\u0434\u0435\u0442 \u0445\u043E\u043B\u043E\u0434, \u0442\u044B
+      \u0432\u0435\u0434\u044C \u0445\u0440\u0430\u043D\u0438\u0448\u044C \u0435\u0433\u043E
+      \u0432\u043D\u0443\u0442\u0440\u0438?"
+    hintThought: "\u0415\u0435 \u043F\u0430\u043B\u044C\u0442\u043E, \u0432\u0438\u0441\u0435\u043B\u043E
+      \u043D\u0430 \u0432\u0435\u0448\u0430\u043B\u043A\u0435, \u0432\u0440\u043E\u0434\u0435. "
     thoughtAfterFind: "\u0415\u0451 \u043F\u0430\u043B\u044C\u0442\u043E... \u041E\u043D\u043E
       \u0432\u0441\u0451 \u0435\u0449\u0451 \u043F\u0430\u0445\u043D\u0435\u0442
-      \u0435\u0451 \u0434\u0443\u0445\u0430\u043C\u0438."
+      \u0435\u0451 \u0434\u0443\u0445\u0430\u043C\u0438. \u0412\u0438\u0434\u0438\u043C\u043E
+      \u0434\u0430, \u043D\u0430\u0441\u0442\u0430\u043B\u043E \u0432\u0440\u0435\u043C\u044F
+      \u0443\u0436\u0435 \u0432\u044B\u0439\u0442\u0438 \u0438\u0437 \u0442\u043E\u0433\u043E
+      \u0432 \u0447\u0435\u043C \u0437\u0430\u043C\u043D\u043A\u0443\u043B\u0441\u044F. "
     itemInteractable: {fileID: 1506338056}
   deskInteractable: {fileID: 1470228093}
   doorInteractable: {fileID: 1307736451}
   translationPanelRef: {fileID: 1750945643}
-  startThought: "\u041E\u043F\u044F\u0442\u044C \u043C\u043D\u0435 \u0441\u043D\u0438\u043B\u0430\u0441\u044C
-    \u0436\u0435\u043D\u0430... \u041F\u043E\u0440\u0430 \u043F\u0440\u043E\u0441\u044B\u043F\u0430\u0442\u044C\u0441\u044F."
-  finalThought: "\u042F \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u044E \u0434\u0432\u0435\u0440\u044C...
-    \u0438 \u0432\u0438\u0436\u0443 \u0441\u0432\u0435\u0442."
+  startThought: "\u041E\u0445, \u043E\u043F\u044F\u0442\u044C \u043C\u043D\u0435
+    \u0441\u043D\u0438\u043B\u0430\u0441\u044C \u043E\u043D\u0430, \u0447\u0442\u043E
+    \u0442\u043E \u0431\u044B\u043B\u043E \u043F\u0440\u043E \u0440\u0430\u0431\u043E\u0442\u0443
+    \u0438 \u0432\u0435\u0441\u043D\u0443. \u041D\u0435 \u043F\u043E\u043C\u043D\u044E,
+    \u043B\u0430\u0434\u043D\u043E \u043D\u0430\u0434\u043E \u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C.. "
+  finalThought: "\u0414\u0443\u043C\u0430\u044E \u0434\u0430, \u043D\u0430\u0441\u0442\u0430\u043B\u043E
+    \u0432\u0440\u0435\u043C\u044F, \u0445\u0432\u0430\u0442\u0438\u0442 \u0443\u043D\u044B\u043D\u0438\u044F,
+    \u0432\u0435\u0434\u044C \u0423\u043D\u044B\u043B\u044B\u0439 \u0434\u0443\u0445
+    \u043A\u0430\u043A \u0438\u0437\u0432\u0435\u0441\u0442\u043D\u043E \u0441\u0443\u0448\u0438\u0442
+    \u043A\u043E\u0441\u0442\u0438. "
 --- !u!1 &2031089308
 GameObject:
   m_ObjectHideFlags: 0
@@ -7578,7 +7650,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.066721916, y: -0.6562429}
+  m_Offset: {x: 0.17057514, y: -0.65624285}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -7588,7 +7660,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.4141865, y: 3.0842543}
+  m_Size: {x: 1.9395924, y: 3.0842543}
   m_EdgeRadius: 0
 --- !u!114 &2034294551
 MonoBehaviour:
@@ -7729,8 +7801,8 @@ Transform:
   m_GameObject: {fileID: 2122187356}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.0675, z: 0}
-  m_LocalScale: {x: 1.0735, y: 1.1564814, z: 1.0735}
+  m_LocalPosition: {x: -0.042, y: 0.0668, z: 0}
+  m_LocalScale: {x: 0.87799704, y: 0.7834926, z: 0.9106501}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -7780,11 +7852,11 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 930207969
-  m_SortingLayer: 1
+  m_SortingLayerID: 1709665501
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: abbed912539bfd0428e4f6673912d3c6, type: 3}
+  m_Sprite: {fileID: -6317134368525393209, guid: 41128cc16d3f21e49ac17979a8ccd224, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
