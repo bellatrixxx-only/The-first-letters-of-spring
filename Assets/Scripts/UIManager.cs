@@ -121,8 +121,25 @@ public class UIManager : MonoBehaviour
 
     public void ShowMainMenu()
     {
+        Debug.Log("[UIManager] Инициирован возврат в главное меню.");
         HideAllPanels();
-        if (mainMenuPanel != null) mainMenuPanel.SetActive(true);
+
+        
+        if (whiteOverlay != null)
+        {
+            whiteOverlay.color = new Color(1f, 1f, 1f, 0f);
+            
+        }
+
+        if (mainMenuPanel != null)
+        {
+            mainMenuPanel.SetActive(true);
+            Debug.Log("[UIManager] Главное меню активировано.");
+        }
+        else
+        {
+            Debug.LogError("[UIManager] mainMenuPanel не назначен в Инспекторе!");
+        }
     }
 
     [Header("Overlays")]

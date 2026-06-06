@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\\u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0432\u0435\u0441\u043D\u044B\\assets\\scripts\\outrosequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\outrosequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interactable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,15 +31,7 @@
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\translationscreenui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\\u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0432\u0435\u0441\u043D\u044B\\assets\\scripts\\outrosequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\outrosequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\\u043F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0432\u0435\u0441\u043D\u044B\\assets\\scripts\\introsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\assets\\scripts\\introsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A003B12-7A8F-911E-F1BB-3275B3DF03F1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\introsequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -58,11 +62,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "TranslationScreenUI.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationScreenUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationScreenUI.cs",
@@ -71,12 +75,11 @@
               "ViewState": "AgIAADUAAAAAAAAAAAAwwBgAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T07:06:31.281Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "GameManager.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\GameManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
@@ -85,12 +88,11 @@
               "ViewState": "AgIAACMAAAAAAAAAAAAwwAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T18:25:34.676Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "TranslationChoiceButton.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\TranslationChoiceButton.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TranslationChoiceButton.cs",
@@ -99,12 +101,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-31T07:09:27.426Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Interactable.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\Interactable.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Interactable.cs",
@@ -113,25 +114,37 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-30T18:24:52.255Z",
-              "IsPinned": true,
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiAccessibleState.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ai.assistant@bde8e124bc72\\Modules\\Unity.AI.Toolkit.Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T13:50:37.328Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "OutroSequence.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\OutroSequence.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\OutroSequence.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\OutroSequence.cs",
               "RelativeToolTip": "Assets\\Scripts\\OutroSequence.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAwwA4AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwD8AAABwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T18:52:21.465Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "IntroSequence.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\IntroSequence.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\IntroSequence.cs",
@@ -139,12 +152,11 @@
               "RelativeToolTip": "Assets\\Scripts\\IntroSequence.cs",
               "ViewState": "AgIAACcAAAAAAAAAAAAowA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:41:32.036Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:41:32.036Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "AudioManager.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\AudioManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
@@ -156,7 +168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "ButtonShakeEffect.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\ButtonShakeEffect.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\ButtonShakeEffect.cs",
@@ -168,7 +180,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "InteractionTooltipUI.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\InteractionTooltipUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\InteractionTooltipUI.cs",
@@ -180,7 +192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "PlayerController2D.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\PlayerController2D.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController2D.cs",
@@ -192,20 +204,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "UIManager.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\UIManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UIManager.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\UIManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\UIManager.cs",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAYwKIAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwH4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T18:23:38.231Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-30T18:23:38.231Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "DayController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\\u041F\u0435\u0440\u0432\u044B\u0435 \u0431\u0443\u043A\u0432\u044B \u0412\u0435\u0441\u043D\u044B\\Assets\\Scripts\\DayController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DayController.cs",
